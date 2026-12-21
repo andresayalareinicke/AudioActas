@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AudioActas</string>
+    <string name="select_audio">Seleccionar audio</string>
+    <string name="download_txt">Descargar .txt</string>
+    <string name="settings">Ajustes</string>
+    <string name="empty_placeholder">Selecciona una grabación de audio para generar un resumen detallado con minutos exactos, fechas, tareas y acuerdos.\n\nCuando el resumen esté listo, toca el botón \"Descargar .txt\" arriba para guardarlo en tu celular.</string>
+</resources>
